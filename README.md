@@ -54,6 +54,3 @@ The app loads the full country list once (three paged requests of 100) using `re
 
 ## Credits
 Country data: REST Countries. Exchange rates: [Rates By Exchange Rate API](https://www.exchangerate-api.com). Icons: simple hand-drawn SVG in the style of the Feather icon set (MIT). Fonts: Montserrat and Open Sans (SIL Open Font License) via Google Fonts.
-
-## AI assistance
-See [docs/ai-use.md](docs/ai-use.md).
